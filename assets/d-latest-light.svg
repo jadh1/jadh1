@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 499" width="960" height="499" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<title id="t">Latest commits</title>
+<desc id="d">Initial commit (lms, Dec 26); Staff notification infrastructure: complete Web Push end to end (#59 follow-up) (#398) (dentalsystem, Dec 25); feat(qa): Schemathesis contract gate is now blocking (fixes the 5 real findings it surfaced) (#400) (dentalsystem, Dec 25); fix(ci): scan the real production frontend image in the Trivy job, not the dev image (#397) (dentalsystem, Dec 25); docs: correct the pyright-blocking-gate CLAUDE.md section before merging (#403) (dentalsystem, Dec 25)</desc>
+<rect width="960" height="499" rx="28" fill="#f5f5f7"/>
+<text x="48" y="74" font-size="38" fill="#1d1d1f" text-anchor="start" font-weight="700" letter-spacing="-0.9">Latest commits</text>
+<line x1="55" y1="121" x2="55" y2="429" stroke="#dcdce1" stroke-width="2"/>
+<text x="82" y="128" font-size="21" fill="#1d1d1f" text-anchor="start" font-weight="600" letter-spacing="-0.1">Initial commit</text>
+<text x="82" y="157" font-size="18" fill="#6e6e73" text-anchor="start" font-weight="400" letter-spacing="0">lms, Dec 26</text>
+<text x="82" y="205" font-size="21" fill="#1d1d1f" text-anchor="start" font-weight="600" letter-spacing="-0.1">Staff notification infrastructure: complete Web Push end to end (#59…</text>
+<text x="82" y="234" font-size="18" fill="#6e6e73" text-anchor="start" font-weight="400" letter-spacing="0">dentalsystem, Dec 25</text>
+<text x="82" y="282" font-size="21" fill="#1d1d1f" text-anchor="start" font-weight="600" letter-spacing="-0.1">feat(qa): Schemathesis contract gate is now blocking (fixes the 5 real…</text>
+<text x="82" y="311" font-size="18" fill="#6e6e73" text-anchor="start" font-weight="400" letter-spacing="0">dentalsystem, Dec 25</text>
+<text x="82" y="359" font-size="21" fill="#1d1d1f" text-anchor="start" font-weight="600" letter-spacing="-0.1">fix(ci): scan the real production frontend image in the Trivy job, not the…</text>
+<text x="82" y="388" font-size="18" fill="#6e6e73" text-anchor="start" font-weight="400" letter-spacing="0">dentalsystem, Dec 25</text>
+<text x="82" y="436" font-size="21" fill="#1d1d1f" text-anchor="start" font-weight="600" letter-spacing="-0.1">docs: correct the pyright-blocking-gate CLAUDE.md section before merging…</text>
+<text x="82" y="465" font-size="18" fill="#6e6e73" text-anchor="start" font-weight="400" letter-spacing="0">dentalsystem, Dec 25</text>
+<circle cx="55" cy="121" r="7" fill="#0071e3" stroke="#f5f5f7" stroke-width="3"/>
+<circle cx="55" cy="198" r="7" fill="#0071e3" stroke="#f5f5f7" stroke-width="3"/>
+<circle cx="55" cy="275" r="7" fill="#0071e3" stroke="#f5f5f7" stroke-width="3"/>
+<circle cx="55" cy="352" r="7" fill="#0071e3" stroke="#f5f5f7" stroke-width="3"/>
+<circle cx="55" cy="429" r="7" fill="#0071e3" stroke="#f5f5f7" stroke-width="3"/>
+</svg>

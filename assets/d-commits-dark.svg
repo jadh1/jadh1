@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<title id="t">618 commits in the last 30 days</title>
+<desc id="d">Nov 27: 0; Nov 28: 9; Nov 29: 0; Nov 30: 0; Dec 1: 1; Dec 2: 17; Dec 3: 14; Dec 4: 7; Dec 5: 11; Dec 6: 23; Dec 7: 1; Dec 8: 28; Dec 9: 14; Dec 10: 18; Dec 11: 24; Dec 12: 32; Dec 13: 8; Dec 14: 11; Dec 15: 9; Dec 16: 0; Dec 17: 31; Dec 18: 33; Dec 19: 34; Dec 20: 28; Dec 21: 0; Dec 22: 97; Dec 23: 81; Dec 24: 77; Dec 25: 9; Dec 26: 1</desc>
+<rect width="960" height="480" rx="28" fill="#1c1c1e"/>
+<text x="48" y="98" font-size="68" fill="#f5f5f7" text-anchor="start" font-weight="700" letter-spacing="-2.04">618</text>
+<text x="48" y="132" font-size="21" fill="#f5f5f7" text-anchor="start" font-weight="600" letter-spacing="-0.2">commits in the last 30 days</text>
+<text x="48" y="160" font-size="18" fill="#a1a1a6" text-anchor="start" font-weight="400" letter-spacing="0">Public projects, active on 25 days</text>
+<line x1="48" y1="420" x2="860" y2="420" stroke="#38383b"/>
+<text x="912" y="426" font-size="17" fill="#a1a1a6" text-anchor="end" font-weight="400" letter-spacing="0">0</text>
+<line x1="48" y1="313" x2="860" y2="313" stroke="#38383b"/>
+<text x="912" y="319" font-size="17" fill="#a1a1a6" text-anchor="end" font-weight="400" letter-spacing="0">50</text>
+<line x1="48" y1="206" x2="860" y2="206" stroke="#38383b"/>
+<text x="912" y="212" font-size="17" fill="#a1a1a6" text-anchor="end" font-weight="400" letter-spacing="0">100</text>
+<path d="M79.6 420 v-14.3 q0 -5 5 -5 h8.0 q5 0 5 5 v14.3 z" fill="#2997ff"/>
+<text x="48" y="452" font-size="17" fill="#a1a1a6" text-anchor="start" font-weight="400" letter-spacing="0">Nov 28</text>
+<path d="M160.8 420 v0.0 q0 -4 4 -4 h10.0 q4 0 4 4 v0.0 z" fill="#2997ff"/>
+<path d="M187.9 420 v-31.4 q0 -5 5 -5 h8.0 q5 0 5 5 v31.4 z" fill="#2997ff"/>
+<path d="M214.9 420 v-25.0 q0 -5 5 -5 h8.0 q5 0 5 5 v25.0 z" fill="#2997ff"/>
+<path d="M242.0 420 v-10.0 q0 -5 5 -5 h8.0 q5 0 5 5 v10.0 z" fill="#2997ff"/>
+<path d="M269.1 420 v-18.5 q0 -5 5 -5 h8.0 q5 0 5 5 v18.5 z" fill="#2997ff"/>
+<text x="278.067" y="452" font-size="17" fill="#a1a1a6" text-anchor="middle" font-weight="400" letter-spacing="0">Dec 5</text>
+<path d="M296.1 420 v-44.2 q0 -5 5 -5 h8.0 q5 0 5 5 v44.2 z" fill="#2997ff"/>
+<path d="M323.2 420 v0.0 q0 -4 4 -4 h10.0 q4 0 4 4 v0.0 z" fill="#2997ff"/>
+<path d="M350.3 420 v-54.9 q0 -5 5 -5 h8.0 q5 0 5 5 v54.9 z" fill="#2997ff"/>
+<path d="M377.3 420 v-25.0 q0 -5 5 -5 h8.0 q5 0 5 5 v25.0 z" fill="#2997ff"/>
+<path d="M404.4 420 v-33.5 q0 -5 5 -5 h8.0 q5 0 5 5 v33.5 z" fill="#2997ff"/>
+<path d="M431.5 420 v-46.4 q0 -5 5 -5 h8.0 q5 0 5 5 v46.4 z" fill="#2997ff"/>
+<path d="M458.5 420 v-63.5 q0 -5 5 -5 h8.0 q5 0 5 5 v63.5 z" fill="#2997ff"/>
+<text x="467.533" y="452" font-size="17" fill="#a1a1a6" text-anchor="middle" font-weight="400" letter-spacing="0">Dec 12</text>
+<path d="M485.6 420 v-12.1 q0 -5 5 -5 h8.0 q5 0 5 5 v12.1 z" fill="#2997ff"/>
+<path d="M512.7 420 v-18.5 q0 -5 5 -5 h8.0 q5 0 5 5 v18.5 z" fill="#2997ff"/>
+<path d="M539.7 420 v-14.3 q0 -5 5 -5 h8.0 q5 0 5 5 v14.3 z" fill="#2997ff"/>
+<path d="M593.9 420 v-61.3 q0 -5 5 -5 h8.0 q5 0 5 5 v61.3 z" fill="#2997ff"/>
+<path d="M620.9 420 v-65.6 q0 -5 5 -5 h8.0 q5 0 5 5 v65.6 z" fill="#2997ff"/>
+<path d="M648.0 420 v-67.8 q0 -5 5 -5 h8.0 q5 0 5 5 v67.8 z" fill="#2997ff"/>
+<text x="657" y="452" font-size="17" fill="#a1a1a6" text-anchor="middle" font-weight="400" letter-spacing="0">Dec 19</text>
+<path d="M675.1 420 v-54.9 q0 -5 5 -5 h8.0 q5 0 5 5 v54.9 z" fill="#2997ff"/>
+<path d="M729.2 420 v-202.6 q0 -5 5 -5 h8.0 q5 0 5 5 v202.6 z" fill="#2997ff"/>
+<path d="M756.3 420 v-168.3 q0 -5 5 -5 h8.0 q5 0 5 5 v168.3 z" fill="#2997ff"/>
+<path d="M783.3 420 v-159.8 q0 -5 5 -5 h8.0 q5 0 5 5 v159.8 z" fill="#2997ff"/>
+<path d="M810.4 420 v-14.3 q0 -5 5 -5 h8.0 q5 0 5 5 v14.3 z" fill="#2997ff"/>
+<path d="M837.5 420 v0.0 q0 -4 4 -4 h10.0 q4 0 4 4 v0.0 z" fill="#2997ff"/>
+<text x="855.467" y="452" font-size="17" fill="#a1a1a6" text-anchor="end" font-weight="400" letter-spacing="0">Dec 26</text>
+</svg>

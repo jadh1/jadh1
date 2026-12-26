@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 458" width="480" height="458" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<title id="t">Tools</title>
+<desc id="d">Languages: Python, TypeScript, JavaScript, Go, Rust. Frameworks: React, Next.js, Node.js, FastAPI, Django. Cloud and data: Docker, Kubernetes, AWS, PostgreSQL, Redis, Linux</desc>
+<rect width="480" height="458" rx="28" fill="#1c1c1e"/>
+<text x="32" y="74" font-size="38" fill="#f5f5f7" text-anchor="start" font-weight="700" letter-spacing="-0.9">Tools</text>
+<text x="32" y="122" font-size="18" fill="#a1a1a6" text-anchor="start" font-weight="400" letter-spacing="0">Languages</text>
+<text x="32" y="154" font-size="23" fill="#f5f5f7" text-anchor="start" font-weight="600" letter-spacing="-0.2">Python, TypeScript, JavaScript,</text>
+<text x="32" y="184" font-size="23" fill="#f5f5f7" text-anchor="start" font-weight="600" letter-spacing="-0.2">Go, Rust</text>
+<text x="32" y="234" font-size="18" fill="#a1a1a6" text-anchor="start" font-weight="400" letter-spacing="0">Frameworks</text>
+<text x="32" y="266" font-size="23" fill="#f5f5f7" text-anchor="start" font-weight="600" letter-spacing="-0.2">React, Next.js, Node.js,</text>
+<text x="32" y="296" font-size="23" fill="#f5f5f7" text-anchor="start" font-weight="600" letter-spacing="-0.2">FastAPI, Django</text>
+<text x="32" y="346" font-size="18" fill="#a1a1a6" text-anchor="start" font-weight="400" letter-spacing="0">Cloud and data</text>
+<text x="32" y="378" font-size="23" fill="#f5f5f7" text-anchor="start" font-weight="600" letter-spacing="-0.2">Docker, Kubernetes, AWS,</text>
+<text x="32" y="408" font-size="23" fill="#f5f5f7" text-anchor="start" font-weight="600" letter-spacing="-0.2">PostgreSQL, Redis, Linux</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 798" width="480" height="798" role="img" aria-labelledby="t" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<title id="t">Languages in public projects. Python: 68%; Vue: 16%; TypeScript: 14%; HTML: 2%; JavaScript: &lt;1%; Other: &lt;1%. Thursday is the busiest day. Monday: 882; Tuesday: 605; Wednesday: 904; Thursday: 1,095; Friday: 997; Saturday: 592; Sunday: 607</title>
+<svg x="0" y="0" width="480" height="390" viewBox="0 0 480 390"><rect width="480" height="390" rx="28" fill="#f5f5f7"/>
+<text x="32" y="88" font-size="64" fill="#1d1d1f" text-anchor="start" font-weight="700" letter-spacing="-1.92">Python</text>
+<text x="32" y="122" font-size="21" fill="#1d1d1f" text-anchor="start" font-weight="600" letter-spacing="-0.2">most used in public projects</text>
+<text x="32" y="170" font-size="18" fill="#6e6e73" text-anchor="start" font-weight="400" letter-spacing="0">Python</text>
+<path d="M144 154 h149.7 q5 0 5 5 v10 q0 5 -5 5 h-149.7 z" fill="#0071e3"/>
+<text x="308.7" y="170" font-size="18" fill="#1d1d1f" text-anchor="start" font-weight="600" letter-spacing="0">68%</text>
+<text x="32" y="205" font-size="18" fill="#6e6e73" text-anchor="start" font-weight="400" letter-spacing="0">Vue</text>
+<path d="M144 189 h31.8 q5 0 5 5 v10 q0 5 -5 5 h-31.8 z" fill="#0071e3"/>
+<text x="190.762" y="205" font-size="18" fill="#1d1d1f" text-anchor="start" font-weight="600" letter-spacing="0">16%</text>
+<text x="32" y="240" font-size="18" fill="#6e6e73" text-anchor="start" font-weight="400" letter-spacing="0">TypeScript</text>
+<path d="M144 224 h26.2 q5 0 5 5 v10 q0 5 -5 5 h-26.2 z" fill="#0071e3"/>
+<text x="185.183" y="240" font-size="18" fill="#1d1d1f" text-anchor="start" font-weight="600" letter-spacing="0">14%</text>
+<text x="32" y="275" font-size="18" fill="#6e6e73" text-anchor="start" font-weight="400" letter-spacing="0">HTML</text>
+<path d="M144 259 h0.0 q5 0 5 5 v10 q0 5 -5 5 h-0.0 z" fill="#0071e3"/>
+<text x="159" y="275" font-size="18" fill="#1d1d1f" text-anchor="start" font-weight="600" letter-spacing="0">2%</text>
+<text x="32" y="310" font-size="18" fill="#6e6e73" text-anchor="start" font-weight="400" letter-spacing="0">JavaScript</text>
+<path d="M144 294 h0.0 q5 0 5 5 v10 q0 5 -5 5 h-0.0 z" fill="#0071e3"/>
+<text x="159" y="310" font-size="18" fill="#1d1d1f" text-anchor="start" font-weight="600" letter-spacing="0">&lt;1%</text>
+<text x="32" y="345" font-size="18" fill="#6e6e73" text-anchor="start" font-weight="400" letter-spacing="0">Other</text>
+<path d="M144 329 h0.0 q5 0 5 5 v10 q0 5 -5 5 h-0.0 z" fill="#0071e3"/>
+<text x="159" y="345" font-size="18" fill="#1d1d1f" text-anchor="start" font-weight="600" letter-spacing="0">&lt;1%</text>
+</svg>
+<svg x="0" y="408" width="480" height="390" viewBox="0 0 480 390"><rect width="480" height="390" rx="28" fill="#f5f5f7"/>
+<text x="32" y="88" font-size="64" fill="#1d1d1f" text-anchor="start" font-weight="700" letter-spacing="-1.92">Thursday</text>
+<text x="32" y="122" font-size="21" fill="#1d1d1f" text-anchor="start" font-weight="600" letter-spacing="-0.2">busiest day in the last 12 months</text>
+<text x="32" y="170" font-size="18" fill="#6e6e73" text-anchor="start" font-weight="400" letter-spacing="0">Monday</text>
+<path d="M144 154 h178.6 q5 0 5 5 v10 q0 5 -5 5 h-178.6 z" fill="#0071e3"/>
+<text x="337.649" y="170" font-size="18" fill="#1d1d1f" text-anchor="start" font-weight="600" letter-spacing="0">882</text>
+<text x="32" y="200" font-size="18" fill="#6e6e73" text-anchor="start" font-weight="400" letter-spacing="0">Tuesday</text>
+<path d="M144 184 h121.0 q5 0 5 5 v10 q0 5 -5 5 h-121.0 z" fill="#0071e3"/>
+<text x="279.973" y="200" font-size="18" fill="#1d1d1f" text-anchor="start" font-weight="600" letter-spacing="0">605</text>
+<text x="32" y="230" font-size="18" fill="#6e6e73" text-anchor="start" font-weight="400" letter-spacing="0">Wednesday</text>
+<path d="M144 214 h183.2 q5 0 5 5 v10 q0 5 -5 5 h-183.2 z" fill="#0071e3"/>
+<text x="342.23" y="230" font-size="18" fill="#1d1d1f" text-anchor="start" font-weight="600" letter-spacing="0">904</text>
+<text x="32" y="260" font-size="18" fill="#6e6e73" text-anchor="start" font-weight="400" letter-spacing="0">Thursday</text>
+<path d="M144 244 h223.0 q5 0 5 5 v10 q0 5 -5 5 h-223.0 z" fill="#0071e3"/>
+<text x="382" y="260" font-size="18" fill="#1d1d1f" text-anchor="start" font-weight="600" letter-spacing="0">1,095</text>
+<text x="32" y="290" font-size="18" fill="#6e6e73" text-anchor="start" font-weight="400" letter-spacing="0">Friday</text>
+<path d="M144 274 h202.6 q5 0 5 5 v10 q0 5 -5 5 h-202.6 z" fill="#0071e3"/>
+<text x="361.595" y="290" font-size="18" fill="#1d1d1f" text-anchor="start" font-weight="600" letter-spacing="0">997</text>
+<text x="32" y="320" font-size="18" fill="#6e6e73" text-anchor="start" font-weight="400" letter-spacing="0">Saturday</text>
+<path d="M144 304 h118.3 q5 0 5 5 v10 q0 5 -5 5 h-118.3 z" fill="#0071e3"/>
+<text x="277.266" y="320" font-size="18" fill="#1d1d1f" text-anchor="start" font-weight="600" letter-spacing="0">592</text>
+<text x="32" y="350" font-size="18" fill="#6e6e73" text-anchor="start" font-weight="400" letter-spacing="0">Sunday</text>
+<path d="M144 334 h121.4 q5 0 5 5 v10 q0 5 -5 5 h-121.4 z" fill="#0071e3"/>
+<text x="280.389" y="350" font-size="18" fill="#1d1d1f" text-anchor="start" font-weight="600" letter-spacing="0">607</text>
+</svg>
+</svg>

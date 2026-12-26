@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 282 222" width="282" height="222" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<title id="t">Property listing</title>
+<desc id="d">Home search for buyers, listings and leads for agents</desc>
+<svg x="5" width="272" height="211" viewBox="0 0 320 248"><rect width="320" height="248" rx="28" fill="#f5f5f7"/>
+<text x="26" y="58" font-size="28" fill="#1d1d1f" text-anchor="start" font-weight="700" letter-spacing="-0.6">Property listing</text>
+<text x="26" y="94" font-size="18" fill="#6e6e73" text-anchor="start" font-weight="400" letter-spacing="0">Home search for buyers,</text>
+<text x="26" y="119" font-size="18" fill="#6e6e73" text-anchor="start" font-weight="400" letter-spacing="0">listings and leads for agents</text>
+<circle cx="33" cy="214" r="6" fill="#0071e3"/>
+<text x="48" y="220" font-size="17" fill="#1d1d1f" text-anchor="start" font-weight="600" letter-spacing="0">TypeScript</text>
+</svg>
+</svg>
