@@ -21,21 +21,21 @@
 
 ---
 
-### 🏆 GitHub Profile Trophies & Achievements
+### 🏆 Contributions by Year
 <p align="center">
   <a href="https://github.com/jadh1?tab=achievements">
-    <img src="./trophies.svg" width="100%" alt="Jad's GitHub Trophies" />
+    <img src="./trophies.svg" width="100%" alt="Contributions by year, counted by GitHub" />
   </a>
 </p>
 
 ---
 
-### 📊 Performance & Consistency Metrics Console
+### 📊 Recent Activity
 
 <p align="center">
-  <!-- Wide Executive Engineering Velocity Console (Full Width 100%) -->
+  <!-- Redrawn by .github/workflows/live-stats.yml -->
   <a href="https://github.com/jadh1?tab=repositories">
-    <img src="./activity_chart.svg" width="100%" alt="Engineering Velocity & Performance Console" />
+    <img src="./activity_chart.svg" width="100%" alt="Daily contributions over the last 30 days, counted by GitHub" />
   </a>
 </p>
 
