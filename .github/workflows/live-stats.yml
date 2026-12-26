@@ -19,18 +19,18 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - name: Draw charts from GitHub's counts
+      - name: Update commits and charts from GitHub
         run: python3 scripts/live_stats.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PROFILE_LOGIN: ${{ github.repository_owner }}
-      - name: Save the charts if they changed
+      - name: Save the profile if it changed
         run: |
-          git add activity_chart.svg trophies.svg
+          git add README.md assets
           git diff --staged --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore: update live contribution stats [skip ci]"
+          git commit -m "chore: update live profile [skip ci]"
           for i in 1 2 3; do
             git pull --rebase origin main && git push && exit 0
             sleep 5

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 486" width="480" height="486" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<title id="t">536 contributions in the last 30 days</title>
+<desc id="d">Updated Dec 26, 2026. Nov 27: 0; Nov 28: 0; Nov 29: 0; Nov 30: 0; Dec 1: 0; Dec 2: 0; Dec 3: 0; Dec 4: 0; Dec 5: 0; Dec 6: 0; Dec 7: 0; Dec 8: 0; Dec 9: 0; Dec 10: 0; Dec 11: 0; Dec 12: 0; Dec 13: 0; Dec 14: 0; Dec 15: 0; Dec 16: 0; Dec 17: 0; Dec 18: 100; Dec 19: 102; Dec 20: 178; Dec 21: 5; Dec 22: 6; Dec 23: 2; Dec 24: 121; Dec 25: 15; Dec 26: 7</desc>
+<style>@media (prefers-reduced-motion:no-preference){.b{transform-origin:0 420px;animation:rise .7s cubic-bezier(.16,1,.3,1) backwards}@keyframes rise{from{transform:scaleY(.6)}}}</style>
+<rect width="480" height="486" rx="24" fill="#f5f5f7"/>
+<text x="30" y="92" font-size="60" fill="#1d1d1f" text-anchor="start" font-weight="700" letter-spacing="-2.4">536</text>
+<text x="30" y="130" font-size="22" fill="#1d1d1f" text-anchor="start" font-weight="600" letter-spacing="-0.2">contributions in the last 30 days</text>
+<text x="30" y="162" font-size="20" fill="#6e6e73" text-anchor="start" font-weight="400" letter-spacing="0">Active on 9 days.</text>
+<line x1="30" y1="420" x2="392" y2="420" stroke="#dcdce1"/>
+<text x="450" y="426" font-size="19" fill="#6e6e73" text-anchor="end" font-weight="400" letter-spacing="0">0</text>
+<line x1="30" y1="319" x2="392" y2="319" stroke="#dcdce1"/>
+<text x="450" y="325" font-size="19" fill="#6e6e73" text-anchor="end" font-weight="400" letter-spacing="0">100</text>
+<line x1="30" y1="218" x2="392" y2="218" stroke="#dcdce1"/>
+<text x="450" y="224" font-size="19" fill="#6e6e73" text-anchor="end" font-weight="400" letter-spacing="0">200</text>
+<text x="30" y="452" font-size="19" fill="#6e6e73" text-anchor="start" font-weight="400" letter-spacing="0">Nov 28</text>
+<text x="217.033" y="452" font-size="19" fill="#6e6e73" text-anchor="middle" font-weight="400" letter-spacing="0">Dec 12</text>
+<path class="b" style="animation-delay:252ms" d="M284.9 420 v-97.0 q0 -4 4 -4 h1.1 q4 0 4 4 v97.0 z" fill="#0071e3"/>
+<path class="b" style="animation-delay:264ms" d="M297.0 420 v-99.0 q0 -4 4 -4 h1.1 q4 0 4 4 v99.0 z" fill="#0071e3"/>
+<path class="b" style="animation-delay:276ms" d="M309.0 420 v-175.8 q0 -4 4 -4 h1.1 q4 0 4 4 v175.8 z" fill="#0071e3"/>
+<path class="b" style="animation-delay:288ms" d="M321.1 420 v-1.0 q0 -4 4 -4 h1.1 q4 0 4 4 v1.0 z" fill="#0071e3"/>
+<path class="b" style="animation-delay:300ms" d="M333.2 420 v-2.1 q0 -4 4 -4 h1.1 q4 0 4 4 v2.1 z" fill="#0071e3"/>
+<path class="b" style="animation-delay:312ms" d="M345.2 420 v0.0 q0 -4 4 -4 h1.1 q4 0 4 4 v0.0 z" fill="#0071e3"/>
+<path class="b" style="animation-delay:324ms" d="M357.3 420 v-118.2 q0 -4 4 -4 h1.1 q4 0 4 4 v118.2 z" fill="#0071e3"/>
+<path class="b" style="animation-delay:336ms" d="M369.4 420 v-11.2 q0 -4 4 -4 h1.1 q4 0 4 4 v11.2 z" fill="#0071e3"/>
+<path class="b" style="animation-delay:348ms" d="M381.4 420 v-3.1 q0 -4 4 -4 h1.1 q4 0 4 4 v3.1 z" fill="#0071e3"/>
+<text x="390.5" y="452" font-size="19" fill="#6e6e73" text-anchor="end" font-weight="400" letter-spacing="0">Dec 26</text>
+</svg>

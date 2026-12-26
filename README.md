@@ -1,83 +1,79 @@
-<div align="center">
-
-# 👋 Hey there, I'm Jad!
-### 🚀 Software Architect • Full-Stack Engineer • Cloud Systems Builder
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Building+Scalable+Cloud+Architectures;Full-Stack+Web+%26+Distributed+Systems;Transforming+Ideas+into+High-Performance+Software;Continuous+Integration+%26+DevOps+Excellence" alt="Typing SVG" />
-</p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/hero-dark-phone.svg">
+  <source media="(max-width: 600px)" srcset="./assets/hero-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <img src="./assets/hero-light.svg" width="100%" alt="Jad Haidar. Software architect. Full-stack engineer. Cloud systems builder.">
+</picture>
 
 <p align="center">
-  <a href="https://github.com/jadh1">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="mailto:jad.haidar.ahmad315@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Gmail"/>
-  </a>
-  <a href="https://www.linkedin.com/in/jad-haidar-/">
-    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/>
-  </a>
+  <a href="https://www.linkedin.com/in/jad-haidar-/">Contact me on LinkedIn</a> &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/jadh1?tab=repositories">See all projects</a>
 </p>
 
----
+<br>
 
-### 🏆 Contributions by Year
+## Latest commits
+
+<!-- commits:start -->
+
+**[Initial commit](https://github.com/jadh1/lms/commit/089f001c2769481200f3f65c3f1bc269db2971e8)**<br>[lms](https://github.com/jadh1/lms), Dec 26
+
+**[Staff notification infrastructure: complete Web Push end to end (\#59 follow-up)…](https://github.com/jadh1/dentalsystem/commit/00e4ee5fd705572310c31ba0789699d66fa20a9b)**<br>[dentalsystem](https://github.com/jadh1/dentalsystem), Dec 25
+
+**[feat(qa): Schemathesis contract gate is now blocking (fixes the 5 real findings it…](https://github.com/jadh1/dentalsystem/commit/2ed11aea9fea126ae50a68b40dff495cd4b05a2c)**<br>[dentalsystem](https://github.com/jadh1/dentalsystem), Dec 25
+
+**[fix(ci): scan the real production frontend image in the Trivy job, not the dev…](https://github.com/jadh1/dentalsystem/commit/c37258d18e5e3987cdf6ac5b343eead85e0ded45)**<br>[dentalsystem](https://github.com/jadh1/dentalsystem), Dec 25
+
+**[docs: correct the pyright-blocking-gate CLAUDE.md section before merging (\#403)](https://github.com/jadh1/dentalsystem/commit/e7141682079f5392961b64de5bf3c92faf84f212)**<br>[dentalsystem](https://github.com/jadh1/dentalsystem), Dec 25
+
+**[Run viewport checks with runner Chrome on Ubuntu 24.04 and publish source and…](https://github.com/jadh1/dentialsystemapplication/commit/fd960aad79b27c6777859cdaea446dabbe1aafc0)**<br>[dentialsystemapplication](https://github.com/jadh1/dentialsystemapplication), Dec 24
+
+<!-- commits:end -->
+
+Public projects only. This list updates itself.
+
+<br>
+
+## Activity
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/activity-dark-phone.svg">
+  <source media="(max-width: 600px)" srcset="./assets/activity-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
+  <img src="./assets/activity-light.svg" width="100%" alt="Daily contributions over the last 30 days, counted by GitHub">
+</picture>
+
+Counted by GitHub, private work included.
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/years-dark-phone.svg">
+  <source media="(max-width: 600px)" srcset="./assets/years-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/years-dark.svg">
+  <img src="./assets/years-light.svg" width="100%" alt="Contributions by year, counted by GitHub">
+</picture>
+
+<br>
+
+## Projects
+
+| Project | What it is |
+| :-- | :-- |
+| [Dental system](https://github.com/jadh1/dentalsystem) | Software for running a dental clinic |
+| [LMS](https://github.com/jadh1/lms) | Online courses, quizzes and progress tracking with an AI learning assistant |
+| [Property listing](https://github.com/jadh1/Property-listing) | Home search for buyers, listings and leads for agents |
+
+<br>
+
+## Tools
+
+| Area | What I use |
+| :-- | :-- |
+| Languages | Python, TypeScript, JavaScript, Go, Rust |
+| Frameworks | React, Next.js, Node.js, FastAPI, Django |
+| Cloud and data | Docker, Kubernetes, AWS, PostgreSQL, Redis, Linux |
+
+<br>
+
 <p align="center">
-  <a href="https://github.com/jadh1?tab=achievements">
-    <img src="./trophies.svg" width="100%" alt="Contributions by year, counted by GitHub" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=jadh1&label=Profile+views&color=6e6e73&style=flat" alt="Profile view count">
 </p>
-
----
-
-### 📊 Recent Activity
-
-<p align="center">
-  <!-- Redrawn by .github/workflows/live-stats.yml -->
-  <a href="https://github.com/jadh1?tab=repositories">
-    <img src="./activity_chart.svg" width="100%" alt="Daily contributions over the last 30 days, counted by GitHub" />
-  </a>
-</p>
-
-<p align="center">
-  <!-- Live Consistency Streak & Activity Card (Wide Responsive Format) -->
-  <a href="https://github.com/jadh1">
-    <img src="https://streak-stats.demolab.com/?user=jadh1&theme=tokyonight&hide_border=true&fire=38bdf8&ring=38bdf8&currStreakLabel=38bdf8&sideLabels=94a3b8&dates=64748b&background=0f172a" width="750" alt="GitHub Consistency Streak" />
-  </a>
-</p>
-
----
-
-### 🛠️ Tech Stack & Engineering Toolkit
-
-<p align="center">
-  <!-- Languages -->
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-  <br>
-  <!-- Frameworks & Backend -->
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-  <br>
-  <!-- Cloud & DevOps -->
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=jadh1&label=Profile%20Views&color=38bdf8&style=flat-square" alt="Profile Views" />
-</p>
-
-</div>
