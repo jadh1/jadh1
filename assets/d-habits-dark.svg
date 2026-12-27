@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 382.688" width="960" height="382.688" role="img" aria-labelledby="t" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Roboto,Helvetica,Arial,sans-serif">
-<title id="t">Languages in public projects. Python: 68%; Vue: 16%; TypeScript: 14%; HTML: 2%; JavaScript: &lt;1%; Other: &lt;1%. Thursday is the busiest day. Monday: 895; Tuesday: 757; Wednesday: 1,017; Thursday: 1,228; Friday: 1,061; Saturday: 678; Sunday: 668</title>
+<title id="t">Languages in public projects. Python: 68%; Vue: 16%; TypeScript: 14%; HTML: 2%; JavaScript: &lt;1%; Other: &lt;1%. Thursday is the busiest day. Monday: 895; Tuesday: 757; Wednesday: 1,017; Thursday: 1,228; Friday: 1,061; Saturday: 678; Sunday: 669</title>
 <svg x="0" y="0" width="471" height="382.688" viewBox="0 0 480 390"><rect width="480" height="390" rx="28" fill="#1c1c1e"/>
 <text x="32" y="88" font-size="64" fill="#f5f5f7" text-anchor="start" font-weight="700" letter-spacing="-1.92">Python</text>
 <text x="32" y="122" font-size="21" fill="#f5f5f7" text-anchor="start" font-weight="600" letter-spacing="-0.2">most used in public projects</text>
@@ -44,7 +44,7 @@
 <path d="M144 304 h120.9 q5 0 5 5 v10 q0 5 -5 5 h-120.9 z" fill="#2997ff"/>
 <text x="279.883" y="320" font-size="18" fill="#f5f5f7" text-anchor="start" font-weight="600" letter-spacing="0">678</text>
 <text x="32" y="350" font-size="18" fill="#a1a1a6" text-anchor="start" font-weight="400" letter-spacing="0">Sunday</text>
-<path d="M144 334 h119.0 q5 0 5 5 v10 q0 5 -5 5 h-119.0 z" fill="#2997ff"/>
-<text x="278.026" y="350" font-size="18" fill="#f5f5f7" text-anchor="start" font-weight="600" letter-spacing="0">668</text>
+<path d="M144 334 h119.2 q5 0 5 5 v10 q0 5 -5 5 h-119.2 z" fill="#2997ff"/>
+<text x="278.212" y="350" font-size="18" fill="#f5f5f7" text-anchor="start" font-weight="600" letter-spacing="0">669</text>
 </svg>
 </svg>
