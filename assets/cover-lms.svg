@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 282 250" width="282" height="250" role="img" aria-labelledby="t" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<title id="t">LMS</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6d3bd1"/><stop offset="1" stop-color="#371a78"/></linearGradient><clipPath id="c"><rect x="5" y="5" width="272" height="240" rx="20"/></clipPath></defs>
+<g clip-path="url(#c)"><rect x="5" y="5" width="272" height="240" fill="url(#g)"/>
+<g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5" opacity=".14" transform="translate(142 -22) scale(1.7)"><path d="M50 20L94 41L50 62L6 41ZM24 50V70C34 82 66 82 76 70V50M94 41V66"/></g>
+<g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="6" transform="translate(25 27) scale(.56)"><path d="M50 20L94 41L50 62L6 41ZM24 50V70C34 82 66 82 76 70V50M94 41V66"/></g>
+<text x="25" y="128" font-size="21" fill="#ffffff" text-anchor="start" font-weight="700" letter-spacing="-0.4">LMS</text>
+<text x="25" y="153" font-size="14" fill="#ffffff" text-anchor="start" font-weight="400" letter-spacing="0">Online courses with video lessons,</text>
+<text x="25" y="172" font-size="14" fill="#ffffff" text-anchor="start" font-weight="400" letter-spacing="0">quizzes and an AI tutor</text>
+<text x="25" y="226" font-size="13" fill="#ffffff" text-anchor="start" font-weight="600" letter-spacing="0">TypeScript</text>
+</g>
+</svg>
