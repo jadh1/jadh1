@@ -92,11 +92,11 @@ Python, TypeScript, JavaScript, Go, Rust; React, Next.js, Vue, Node.js, FastAPI,
 
 <!-- commits:start -->
 
+- [docs: add evidence-based portfolio overview (\#405)](https://github.com/jadh1/dentalsystem/commit/81fa0a232d97d0d32fd5d7c0c75303171fe4c48e) in [dentalsystem](https://github.com/jadh1/dentalsystem)
 - [Merge pull request \#1 from jadh1/docs-portfolio-seo](https://github.com/jadh1/Copmany-Nas-server/commit/efb3b3ccbcf817d561bdec4a6a469ae21a96ef03) in [Copmany-Nas-server](https://github.com/jadh1/Copmany-Nas-server)
 - [Merge pull request \#1 from jadh1/docs-portfolio-seo](https://github.com/jadh1/Property-listing/commit/405857912af5d9010da3e1816efd3798d87e05c3) in [Property-listing](https://github.com/jadh1/Property-listing)
 - [Merge pull request \#1 from jadh1/docs-portfolio-seo](https://github.com/jadh1/lms/commit/aec28fce8ed90f27ca03f91958619040bd537116) in [lms](https://github.com/jadh1/lms)
 - [Merge pull request \#102 from jadh1/docs-portfolio-seo](https://github.com/jadh1/dentialsystemapplication/commit/156428d8d0c379b8b6fbe14044fd71f3b60b1656) in [dentialsystemapplication](https://github.com/jadh1/dentialsystemapplication)
-- [docs: add evidence-based portfolio overview](https://github.com/jadh1/Copmany-Nas-server/commit/30618d9b6556c7a51fc5daaf1afbf456a8baf84e) in [Copmany-Nas-server](https://github.com/jadh1/Copmany-Nas-server)
 
 <!-- commits:end -->
 
