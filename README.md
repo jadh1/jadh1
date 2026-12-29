@@ -2,13 +2,48 @@
 
 <picture><source media="(max-width: 600px)" srcset="./assets/d-hero-phone.svg"><img src="./assets/d-hero.svg" width="100%" alt="Jad Haidar. Software architect. Full-stack engineer. Cloud systems builder."></picture>
 
-# 👋 Hi, I'm Jad
+# Jad Haidar — Software Architect & Full-Stack Engineer
 
-### I build software for clinics, schools, real estate and company clouds
+### AI engineering · Enterprise software · SaaS · Business automation
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jad_Haidar-0A66C2?style=flat-square&labelColor=1d1d1f)](https://www.linkedin.com/in/jad-haidar-/) [![Projects](https://img.shields.io/badge/GitHub-See_all_projects-0071e3?style=flat-square&logo=github&labelColor=1d1d1f)](https://github.com/jadh1?tab=repositories) ![Profile views](https://komarev.com/ghpvc/?username=jadh1&label=Profile+views&color=0071e3&style=flat-square)
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./dist/github-contribution-grid-snake-dark.svg"><img src="./dist/github-contribution-grid-snake.svg" width="100%" alt="A snake moving across my contribution graph"></picture>
+
+</div>
+
+## Professional overview
+
+I'm Jad Haidar, a software architect and full-stack engineer based in Lebanon, working remotely on software products and business systems. My work spans multi-tenant SaaS, AI-enabled applications, mobile software, workflow automation and system integration.
+
+## Services and technical focus
+
+| Area | Focus |
+| --- | --- |
+| Software architecture | Application design, APIs, databases, multi-tenant systems and modernization |
+| AI engineering | AI assistants, agentic workflows, model integration and MCP |
+| Web and mobile development | Full-stack applications, responsive interfaces and patient-facing software |
+| Business systems | CRM and ERP integration, workflow automation and operational software |
+| Engineering consulting | Technical discovery, architecture reviews, testing and delivery planning |
+
+## Selected projects
+
+| Project | Business problem and scope |
+| --- | --- |
+| [Dentisflow dental management system](https://github.com/jadh1/dentalsystem) | Multi-clinic practice management, patient records, scheduling, treatment planning and billing. |
+| [Dental patient mobile application](https://github.com/jadh1/dentialsystemapplication) | Patient-facing mobile application project; development status should be checked in the repository. |
+| [AI learning management system](https://github.com/jadh1/lms) | Course delivery, quizzes, learner progress and AI-assisted learning. |
+| [Real estate platform](https://github.com/jadh1/Property-listing) | Property discovery, listing management and agent lead workflows. |
+| [Self-hosted company cloud](https://github.com/jadh1/Copmany-Nas-server) | Private file sharing and office collaboration infrastructure. |
+| [Learnixy](https://github.com/jadh1/Learnixy) | AI-powered professional network concept; early-stage repository. |
+
+Project descriptions summarize intended scope; consult each repository for implementation status.
+
+## Technologies
+
+Python, TypeScript, JavaScript, Go, Rust; React, Next.js, Vue, Node.js, FastAPI, Django and Tailwind CSS; PostgreSQL, Redis, Docker, Kubernetes, AWS, Linux and Git.
+
+<div align="center">
 
 ## 💻 Tech stack
 
@@ -69,9 +104,21 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/jad-haidar-/) [![GitHub](https://img.shields.io/badge/GitHub-1d1d1f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jadh1)
 
-## 🤝 Get involved
+</div>
 
-🔍 Browse my projects &nbsp; 🐛 Report a bug &nbsp; 💡 Suggest an improvement &nbsp; ⭐ Star what you like
+## Frequently asked questions
+
+**What does Jad Haidar work on?** Software architecture, full-stack development, AI-enabled applications, SaaS and business system integration.
+
+**Which industries are represented in the public portfolio?** Healthcare and dental practice management, education, real estate and enterprise collaboration.
+
+**Is remote collaboration possible?** Yes. International remote consulting, software development and technical partnerships can be discussed through LinkedIn.
+
+## Contact and collaboration
+
+For software architecture, AI integration, custom application development or technical consulting, [contact Jad Haidar on LinkedIn](https://www.linkedin.com/in/jad-haidar-/). Explore the [public GitHub repositories](https://github.com/jadh1?tab=repositories) for technical context.
+
+<div align="center">
 
 <sub>Contributions are counted by GitHub and include private work. This page updates itself.</sub>
 
