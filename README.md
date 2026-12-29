@@ -120,6 +120,10 @@ For software architecture, AI integration, custom application development or tec
 
 <div align="center">
 
+## 🤝 Get involved
+
+🔍 Browse my projects &nbsp; 🐛 Report a bug &nbsp; 💡 Suggest an improvement &nbsp; ⭐ Star what you like
+
 <sub>Contributions are counted by GitHub and include private work. This page updates itself.</sub>
 
 </div>
