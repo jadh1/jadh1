@@ -39,6 +39,10 @@ I'm Jad Haidar, a software architect and full-stack engineer based in Lebanon, w
 
 Project descriptions summarize intended scope; consult each repository for implementation status.
 
+## Engineering case studies
+
+[Read the technical portfolio case studies](./docs/portfolio-case-studies.md) for documented architecture, design decisions and current limitations across healthcare, education, real estate and enterprise collaboration. These are repository-based engineering summaries, not claims of client outcomes or production certification.
+
 ## Technologies
 
 Python, TypeScript, JavaScript, Go, Rust; React, Next.js, Vue, Node.js, FastAPI, Django and Tailwind CSS; PostgreSQL, Redis, Docker, Kubernetes, AWS, Linux and Git.
