@@ -88,11 +88,11 @@ Python, TypeScript, JavaScript, Go, Rust; React, Next.js, Vue, Node.js, FastAPI,
 
 <!-- commits:start -->
 
+- [Merge pull request \#1 from jadh1/docs-portfolio-seo](https://github.com/jadh1/lms/commit/aec28fce8ed90f27ca03f91958619040bd537116) in [lms](https://github.com/jadh1/lms)
+- [Merge pull request \#102 from jadh1/docs-portfolio-seo](https://github.com/jadh1/dentialsystemapplication/commit/156428d8d0c379b8b6fbe14044fd71f3b60b1656) in [dentialsystemapplication](https://github.com/jadh1/dentialsystemapplication)
+- [docs: add evidence-based portfolio overview](https://github.com/jadh1/lms/commit/00850215fc2a79a368b014337c33a027fbadba5b) in [lms](https://github.com/jadh1/lms)
+- [docs: add evidence-based portfolio overview](https://github.com/jadh1/dentialsystemapplication/commit/647521841aa386cd793961a46546c6d0ac1efc85) in [dentialsystemapplication](https://github.com/jadh1/dentialsystemapplication)
 - [chore: empty commit to refresh contribution history \[skip ci\]](https://github.com/jadh1/dentalsystem/commit/3ae914ecc9a671bd43d4f8f70afb8e968006e83a) in [dentalsystem](https://github.com/jadh1/dentalsystem)
-- [Initial commit](https://github.com/jadh1/lms/commit/089f001c2769481200f3f65c3f1bc269db2971e8) in [lms](https://github.com/jadh1/lms)
-- [Staff notification infrastructure: complete Web Push end to end (\#59 follow-up) (\#398)](https://github.com/jadh1/dentalsystem/commit/00e4ee5fd705572310c31ba0789699d66fa20a9b) in [dentalsystem](https://github.com/jadh1/dentalsystem)
-- [feat(qa): Schemathesis contract gate is now blocking (fixes the 5 real findings it…](https://github.com/jadh1/dentalsystem/commit/2ed11aea9fea126ae50a68b40dff495cd4b05a2c) in [dentalsystem](https://github.com/jadh1/dentalsystem)
-- [fix(ci): scan the real production frontend image in the Trivy job, not the dev image…](https://github.com/jadh1/dentalsystem/commit/c37258d18e5e3987cdf6ac5b343eead85e0ded45) in [dentalsystem](https://github.com/jadh1/dentalsystem)
 
 <!-- commits:end -->
 
