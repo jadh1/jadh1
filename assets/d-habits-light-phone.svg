@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 798" width="480" height="798" role="img" aria-labelledby="t" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Roboto,Helvetica,Arial,sans-serif">
-<title id="t">Languages in public projects. Python: 68%; Vue: 16%; TypeScript: 14%; HTML: 2%; JavaScript: &lt;1%; Other: &lt;1%. Thursday is the busiest day. Monday: 896; Tuesday: 797; Wednesday: 1,017; Thursday: 1,228; Friday: 1,061; Saturday: 678; Sunday: 669</title>
+<title id="t">Languages in public projects. Python: 68%; Vue: 16%; TypeScript: 14%; HTML: 2%; JavaScript: &lt;1%; Other: &lt;1%. Thursday is the busiest day. Monday: 896; Tuesday: 797; Wednesday: 1,008; Thursday: 1,228; Friday: 1,061; Saturday: 678; Sunday: 669</title>
 <svg x="0" y="0" width="480" height="390" viewBox="0 0 480 390"><rect width="480" height="390" rx="28" fill="#f5f5f7"/>
 <text x="32" y="88" font-size="64" fill="#1d1d1f" text-anchor="start" font-weight="700" letter-spacing="-1.92">Python</text>
 <text x="32" y="122" font-size="21" fill="#1d1d1f" text-anchor="start" font-weight="600" letter-spacing="-0.2">most used in public projects</text>
@@ -32,8 +32,8 @@
 <path d="M144 184 h143.0 q5 0 5 5 v10 q0 5 -5 5 h-143.0 z" fill="#0071e3"/>
 <text x="301.977" y="200" font-size="18" fill="#1d1d1f" text-anchor="start" font-weight="600" letter-spacing="0">797</text>
 <text x="32" y="230" font-size="18" fill="#6e6e73" text-anchor="start" font-weight="400" letter-spacing="0">Wednesday</text>
-<path d="M144 214 h183.8 q5 0 5 5 v10 q0 5 -5 5 h-183.8 z" fill="#0071e3"/>
-<text x="342.824" y="230" font-size="18" fill="#1d1d1f" text-anchor="start" font-weight="600" letter-spacing="0">1,017</text>
+<path d="M144 214 h182.2 q5 0 5 5 v10 q0 5 -5 5 h-182.2 z" fill="#0071e3"/>
+<text x="341.153" y="230" font-size="18" fill="#1d1d1f" text-anchor="start" font-weight="600" letter-spacing="0">1,008</text>
 <text x="32" y="260" font-size="18" fill="#6e6e73" text-anchor="start" font-weight="400" letter-spacing="0">Thursday</text>
 <path d="M144 244 h223.0 q5 0 5 5 v10 q0 5 -5 5 h-223.0 z" fill="#0071e3"/>
 <text x="382" y="260" font-size="18" fill="#1d1d1f" text-anchor="start" font-weight="600" letter-spacing="0">1,228</text>
