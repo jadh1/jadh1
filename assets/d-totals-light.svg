@@ -1,9 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 382.688" width="960" height="382.688" role="img" aria-labelledby="t" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Roboto,Helvetica,Arial,sans-serif">
-<title id="t">0 contributions in 2027. January: 0; February: 0; March: 0; April: 0; May: 0; June: 0; July: 0; August: 0; September: 0; October: 0; November: 0; December: 0. 10,585 contributions since 2021. 2022: 347; 2023: 687; 2024: 989; 2025: 1,979; 2026: 6,400; 2027: 0</title>
+<title id="t">20 contributions in 2027. January: 20; February: 0; March: 0; April: 0; May: 0; June: 0; July: 0; August: 0; September: 0; October: 0; November: 0; December: 0. 10,605 contributions since 2021. 2022: 347; 2023: 687; 2024: 989; 2025: 1,979; 2026: 6,400; 2027: 20</title>
 <svg x="0" y="0" width="471" height="382.688" viewBox="0 0 480 390"><rect width="480" height="390" rx="28" fill="#f5f5f7"/>
-<text x="32" y="88" font-size="64" fill="#1d1d1f" text-anchor="start" font-weight="700" letter-spacing="-1.92">0</text>
+<text x="32" y="88" font-size="64" fill="#1d1d1f" text-anchor="start" font-weight="700" letter-spacing="-1.92">20</text>
 <text x="32" y="122" font-size="21" fill="#1d1d1f" text-anchor="start" font-weight="600" letter-spacing="-0.2">contributions in 2027</text>
 <line x1="32" y1="336" x2="448" y2="336" stroke="#dcdce1"/>
+<path d="M38.3 336 v-153.0 q0 -5 5 -5 h12.0 q5 0 5 5 v153.0 z" fill="#0071e3"/>
+<text x="58" y="169" font-size="18" fill="#1d1d1f" text-anchor="middle" font-weight="600" letter-spacing="0">20</text>
 <text x="49.3333" y="362" font-size="17" fill="#6e6e73" text-anchor="middle" font-weight="400" letter-spacing="0">J</text>
 <text x="84" y="362" font-size="17" fill="#6e6e73" text-anchor="middle" font-weight="400" letter-spacing="0">F</text>
 <text x="118.667" y="362" font-size="17" fill="#6e6e73" text-anchor="middle" font-weight="400" letter-spacing="0">M</text>
@@ -18,7 +20,7 @@
 <text x="430.667" y="362" font-size="17" fill="#6e6e73" text-anchor="middle" font-weight="400" letter-spacing="0">D</text>
 </svg>
 <svg x="489" y="0" width="471" height="382.688" viewBox="0 0 480 390"><rect width="480" height="390" rx="28" fill="#f5f5f7"/>
-<text x="32" y="88" font-size="64" fill="#1d1d1f" text-anchor="start" font-weight="700" letter-spacing="-1.92">10,585</text>
+<text x="32" y="88" font-size="64" fill="#1d1d1f" text-anchor="start" font-weight="700" letter-spacing="-1.92">10,605</text>
 <text x="32" y="122" font-size="21" fill="#1d1d1f" text-anchor="start" font-weight="600" letter-spacing="-0.2">contributions since 2021</text>
 <text x="32" y="170" font-size="18" fill="#6e6e73" text-anchor="start" font-weight="400" letter-spacing="0">2022</text>
 <path d="M92 154 h10.2 q5 0 5 5 v10 q0 5 -5 5 h-10.2 z" fill="#0071e3"/>
@@ -36,6 +38,7 @@
 <path d="M92 294 h275.0 q5 0 5 5 v10 q0 5 -5 5 h-275.0 z" fill="#0071e3"/>
 <text x="382" y="310" font-size="18" fill="#1d1d1f" text-anchor="start" font-weight="600" letter-spacing="0">6,400</text>
 <text x="32" y="345" font-size="18" fill="#6e6e73" text-anchor="start" font-weight="400" letter-spacing="0">2027</text>
-<text x="102" y="345" font-size="18" fill="#1d1d1f" text-anchor="start" font-weight="600" letter-spacing="0">0</text>
+<path d="M92 329 h0.0 q5 0 5 5 v10 q0 5 -5 5 h-0.0 z" fill="#0071e3"/>
+<text x="107" y="345" font-size="18" fill="#1d1d1f" text-anchor="start" font-weight="600" letter-spacing="0">20</text>
 </svg>
 </svg>
