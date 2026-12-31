@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 798" width="480" height="798" role="img" aria-labelledby="t" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Roboto,Helvetica,Arial,sans-serif">
-<title id="t">Languages in public projects. Python: 68%; Vue: 16%; TypeScript: 14%; HTML: 2%; JavaScript: &lt;1%; Other: &lt;1%. Thursday is the busiest day. Monday: 896; Tuesday: 797; Wednesday: 1,027; Thursday: 1,230; Friday: 1,061; Saturday: 678; Sunday: 669</title>
+<title id="t">Languages in public projects. Python: 68%; Vue: 16%; TypeScript: 14%; HTML: 2%; JavaScript: &lt;1%; Other: &lt;1%. Thursday is the busiest day. Monday: 896; Tuesday: 797; Wednesday: 1,027; Thursday: 1,247; Friday: 1,061; Saturday: 678; Sunday: 669</title>
 <svg x="0" y="0" width="480" height="390" viewBox="0 0 480 390"><rect width="480" height="390" rx="28" fill="#1c1c1e"/>
 <text x="32" y="88" font-size="64" fill="#f5f5f7" text-anchor="start" font-weight="700" letter-spacing="-1.92">Python</text>
 <text x="32" y="122" font-size="21" fill="#f5f5f7" text-anchor="start" font-weight="600" letter-spacing="-0.2">most used in public projects</text>
@@ -26,25 +26,25 @@
 <text x="32" y="88" font-size="64" fill="#f5f5f7" text-anchor="start" font-weight="700" letter-spacing="-1.92">Thursday</text>
 <text x="32" y="122" font-size="21" fill="#f5f5f7" text-anchor="start" font-weight="600" letter-spacing="-0.2">busiest day in the last 12 months</text>
 <text x="32" y="170" font-size="18" fill="#a1a1a6" text-anchor="start" font-weight="400" letter-spacing="0">Monday</text>
-<path d="M144 154 h161.1 q5 0 5 5 v10 q0 5 -5 5 h-161.1 z" fill="#2997ff"/>
-<text x="320.088" y="170" font-size="18" fill="#f5f5f7" text-anchor="start" font-weight="600" letter-spacing="0">896</text>
+<path d="M144 154 h158.8 q5 0 5 5 v10 q0 5 -5 5 h-158.8 z" fill="#2997ff"/>
+<text x="317.824" y="170" font-size="18" fill="#f5f5f7" text-anchor="start" font-weight="600" letter-spacing="0">896</text>
 <text x="32" y="200" font-size="18" fill="#a1a1a6" text-anchor="start" font-weight="400" letter-spacing="0">Tuesday</text>
-<path d="M144 184 h142.7 q5 0 5 5 v10 q0 5 -5 5 h-142.7 z" fill="#2997ff"/>
-<text x="301.737" y="200" font-size="18" fill="#f5f5f7" text-anchor="start" font-weight="600" letter-spacing="0">797</text>
+<path d="M144 184 h140.7 q5 0 5 5 v10 q0 5 -5 5 h-140.7 z" fill="#2997ff"/>
+<text x="299.723" y="200" font-size="18" fill="#f5f5f7" text-anchor="start" font-weight="600" letter-spacing="0">797</text>
 <text x="32" y="230" font-size="18" fill="#a1a1a6" text-anchor="start" font-weight="400" letter-spacing="0">Wednesday</text>
-<path d="M144 214 h185.4 q5 0 5 5 v10 q0 5 -5 5 h-185.4 z" fill="#2997ff"/>
-<text x="344.371" y="230" font-size="18" fill="#f5f5f7" text-anchor="start" font-weight="600" letter-spacing="0">1,027</text>
+<path d="M144 214 h182.8 q5 0 5 5 v10 q0 5 -5 5 h-182.8 z" fill="#2997ff"/>
+<text x="341.775" y="230" font-size="18" fill="#f5f5f7" text-anchor="start" font-weight="600" letter-spacing="0">1,027</text>
 <text x="32" y="260" font-size="18" fill="#a1a1a6" text-anchor="start" font-weight="400" letter-spacing="0">Thursday</text>
 <path d="M144 244 h223.0 q5 0 5 5 v10 q0 5 -5 5 h-223.0 z" fill="#2997ff"/>
-<text x="382" y="260" font-size="18" fill="#f5f5f7" text-anchor="start" font-weight="600" letter-spacing="0">1,230</text>
+<text x="382" y="260" font-size="18" fill="#f5f5f7" text-anchor="start" font-weight="600" letter-spacing="0">1,247</text>
 <text x="32" y="290" font-size="18" fill="#a1a1a6" text-anchor="start" font-weight="400" letter-spacing="0">Friday</text>
-<path d="M144 274 h191.7 q5 0 5 5 v10 q0 5 -5 5 h-191.7 z" fill="#2997ff"/>
-<text x="350.673" y="290" font-size="18" fill="#f5f5f7" text-anchor="start" font-weight="600" letter-spacing="0">1,061</text>
+<path d="M144 274 h189.0 q5 0 5 5 v10 q0 5 -5 5 h-189.0 z" fill="#2997ff"/>
+<text x="347.992" y="290" font-size="18" fill="#f5f5f7" text-anchor="start" font-weight="600" letter-spacing="0">1,061</text>
 <text x="32" y="320" font-size="18" fill="#a1a1a6" text-anchor="start" font-weight="400" letter-spacing="0">Saturday</text>
-<path d="M144 304 h120.7 q5 0 5 5 v10 q0 5 -5 5 h-120.7 z" fill="#2997ff"/>
-<text x="279.678" y="320" font-size="18" fill="#f5f5f7" text-anchor="start" font-weight="600" letter-spacing="0">678</text>
+<path d="M144 304 h119.0 q5 0 5 5 v10 q0 5 -5 5 h-119.0 z" fill="#2997ff"/>
+<text x="277.965" y="320" font-size="18" fill="#f5f5f7" text-anchor="start" font-weight="600" letter-spacing="0">678</text>
 <text x="32" y="350" font-size="18" fill="#a1a1a6" text-anchor="start" font-weight="400" letter-spacing="0">Sunday</text>
-<path d="M144 334 h119.0 q5 0 5 5 v10 q0 5 -5 5 h-119.0 z" fill="#2997ff"/>
-<text x="278.01" y="350" font-size="18" fill="#f5f5f7" text-anchor="start" font-weight="600" letter-spacing="0">669</text>
+<path d="M144 334 h117.3 q5 0 5 5 v10 q0 5 -5 5 h-117.3 z" fill="#2997ff"/>
+<text x="276.319" y="350" font-size="18" fill="#f5f5f7" text-anchor="start" font-weight="600" letter-spacing="0">669</text>
 </svg>
 </svg>
